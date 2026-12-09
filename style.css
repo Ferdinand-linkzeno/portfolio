@@ -467,8 +467,9 @@ main section {
   transition: .25s;
 }
 .nexoria{
-	with: auto;
+	with: 100%;
 	max-height: 300px;
+	height: auto;
 
 } 
 .projet_info article:hover {
