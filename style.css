@@ -466,7 +466,11 @@ main section {
   border-radius: var(--radius);
   transition: .25s;
 }
+.nexoria{
+	with: auto;
+	max-height: 300px;
 
+} 
 .projet_info article:hover {
   border-color: var(--primary);
 }
