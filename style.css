@@ -460,6 +460,7 @@ main section {
   display: flex;
   flex-direction: column;
   gap: 17px;
+  width: 100%;
   padding: 28px;
   background: var(--card);
   border: 1px solid var(--border);
@@ -468,6 +469,7 @@ main section {
 }
 .nexoria{
 	with: 100%;
+ max-width: 250px;
 	max-height: 300px;
 	height: auto;
 
