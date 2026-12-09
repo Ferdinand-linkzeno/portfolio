@@ -467,12 +467,11 @@ main section {
   border-radius: var(--radius);
   transition: .25s;
 }
-.nexoria{
-	with: 100%;
- max-width: 250px;
-	max-height: 300px;
+#nexoria{
+  width: 100%;
+  max-width: 100%;
 	height: auto;
-
+	border-radius: var(--radius);
 } 
 .projet_info article:hover {
   border-color: var(--primary);
